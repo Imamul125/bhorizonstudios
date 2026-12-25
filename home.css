@@ -237,23 +237,27 @@ h2,.product h2{font:650 clamp(42px,4vw,68px)/1.1 "Segoe UI",Arial,sans-serif;let
 .label svg{top:50%;right:26px;margin-top:-21px;width:42px;height:42px;padding:10px;border-color:#ffffff66}
 .label p{margin-top:5px;color:#dedcdf}
 .label h3{font-size:clamp(25px,2.45vw,42px);letter-spacing:-.035em;line-height:1.1;max-width:calc(100% - 44px);text-wrap:balance}
-#apps{background:#f6f5f1;color:#101216}
+#apps{background:var(--bg)}
+#apps .wrap{position:relative}
+#apps .wrap:before{content:"";position:absolute;inset:calc(-1 * clamp(56px,6.2vw,105px)) 0 auto;height:1px;background:#ffffff1a}
 #apps .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-#apps .section-bar>a{color:#414145}
-#apps .section-bar>a:hover{text-decoration:underline}
-.qiyamo{--tint:#f3c879;--shade:#ca8562;--mist:#493121}
-.rowtrail{--tint:#94eac3;--shade:#37ac89;--mist:#103a30}
-.mindolock{--tint:#b8bcff;--shade:#8187e0;--mist:#23264d}
-.tile[data-kind=app] a{color:#101215;background:white;box-shadow:0 4px 26px #19182b0c,0 0 0 1px #10121508}
-.tile[data-kind=app] .cover{background:linear-gradient(145deg,var(--tint) 25%,var(--shade));aspect-ratio:1.19}
-.tile[data-kind=app] .label p{color:#55575c}
+.qiyamo{--tint:#f3c879;--shade:#b5793e;--mist:#493121}
+.rowtrail{--tint:#94eac3;--shade:#288e76;--mist:#103a30}
+.mindolock{--tint:#b8bcff;--shade:#6267c5;--mist:#23264d}
+.tile[data-kind=app] a{background:#141519;box-shadow:0 0 0 1px #ffffff1c;transition:box-shadow .25s}
+.tile[data-kind=app] .cover{background:radial-gradient(ellipse at 48% 46%,var(--shade),var(--mist) 86%);aspect-ratio:1.19}
+.tile[data-kind=app] .cover:after{content:"";position:absolute;inset:62% 0 0;background:linear-gradient(transparent,#141519)}
+.tile[data-kind=app] .label{padding-top:14px}
+.tile[data-kind=app] .label p{color:#bfc1ca}
 .tile[data-kind=app] .label h3{font-size:clamp(24px,2vw,34px)}
-.tile[data-kind=app] .label svg{border-color:#10121544}
-.tile[data-kind=app] a:hover svg{background:#101215;color:white}
+.tile[data-kind=app] .label svg{color:var(--tint);border-color:color-mix(in srgb,var(--tint) 40%,transparent);margin-top:-27px}
+.tile[data-kind=app] a:is(:hover,:focus-visible){box-shadow:0 0 0 1px var(--tint)}
+.tile[data-kind=app] a:is(:hover,:focus-visible) svg{background:var(--tint);border-color:var(--tint);color:#0b0c0e}
 .devices{position:absolute;inset:0;overflow:hidden;filter:drop-shadow(0 16px 16px #0003);pointer-events:none}
 .devices .device{position:absolute;width:58%;max-width:none;height:auto;left:1%;top:-18%;transform:rotate(-8deg);clip-path:inset(24% 12.5% 3% round 9% / 4%);transition:transform .55s}
 .devices .device+img{left:40%;top:-10%;transform:rotate(7deg)}
 .mindolock .devices .device{clip-path:inset(22.4% 6.3% 5.1% round 7% / 3.2%)}
+.mindolock .devices .device:first-child{clip-path:inset(22.6% 9.8% 5.1% round 7% / 3.2%)}
 .rowtrail .devices .device+img{clip-path:inset(30.6% 27% 3.6% 9.5% round 8% / 4%);top:-18%;left:46%}
 .tile a:hover .devices img:first-child{transform:translateY(-3%) rotate(-5deg)}
 .tile a:hover .devices img+img{transform:translateY(-4%) rotate(4deg)}
