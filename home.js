@@ -8,6 +8,7 @@ function toggleMenu(open) {
 }
 $('.burger').onclick = () => toggleMenu(!menu.classList.contains('open'));
 document.addEventListener('click', e => { if (!e.target.closest('.burger')) toggleMenu(false); });
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 if ($('.hero')) {
   function highlightSection() {
     const section = all('nav a').filter(a => $(a.hash).getBoundingClientRect().top <= 100).pop();
@@ -19,6 +20,48 @@ if ($('.hero')) {
   let featured = 0;
   const slides = all('.slide');
   const picks = all('.picks button');
+  const hero = $('.hero');
+  const rotation = $('.rotation');
+  const track = $('.slides');
+  let paused = reduced.matches;
+  let inView = true;
+  let timer;
+  function scheduleFeature() {
+    clearTimeout(timer);
+    const stopped = paused || document.hidden || !inView ||
+      !!$('#viewer[open]') || menu.classList.contains('open') ||
+      !!hero.querySelector('.slide :focus-visible') ||
+      (matchMedia('(hover: hover)').matches && !!hero.querySelector('.slide .actions :hover'));
+    track.setAttribute('aria-live', stopped ? 'polite' : 'off');
+    if (!stopped) timer = setTimeout(() => feature(featured + 1), 6000);
+  }
+  function setPaused(value) {
+    paused = value;
+    rotation.classList.toggle('paused', paused);
+    rotation.title = paused ? 'Play featured games' : 'Pause featured games';
+    rotation.setAttribute('aria-label', rotation.title);
+    scheduleFeature();
+  }
+  rotation.hidden = false;
+  rotation.onclick = () => setPaused(!paused);
+  reduced.addEventListener('change', () => setPaused(reduced.matches));
+  document.addEventListener('visibilitychange', scheduleFeature);
+  new MutationObserver(scheduleFeature).observe($('#viewer'),{attributes:true,attributeFilter:['open']});
+  new MutationObserver(scheduleFeature).observe(menu,{attributes:true,attributeFilter:['class']});
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      scheduleFeature();
+    }).observe(hero);
+  }
+  for (const action of all('.slide .actions > *')) {
+    action.addEventListener('pointerenter', scheduleFeature);
+    action.addEventListener('pointerleave', scheduleFeature);
+    action.addEventListener('focus', scheduleFeature);
+    action.addEventListener('blur', scheduleFeature);
+  }
+  setPaused(paused);
+
   function feature(index) {
     featured = (index + slides.length) % slides.length;
     slides.forEach((slide,i) => {
@@ -28,7 +71,8 @@ if ($('.hero')) {
       picks[i].setAttribute('aria-pressed', String(!slide.inert));
     });
     $('.progress b').textContent = '0' + (featured + 1);
-    $('.hero').classList.toggle('second', featured === 1);
+    hero.classList.toggle('second', featured === 1);
+    scheduleFeature();
   }
   picks.forEach((button,i) => button.onclick = () => feature(i));
   $('.controls .prev').onclick = () => feature(featured - 1);
@@ -91,16 +135,18 @@ for (const button of all('[data-gallery]')) {
     viewer.showModal();
   };
 }
-$('#viewer .prev').onclick = () => stepPhoto(-1);
-$('#viewer .next').onclick = () => stepPhoto(1);
-$('#viewer .close').onclick = () => viewer.close();
-swipe($('#viewer img'), stepPhoto);
+if (viewer) {
+  $('#viewer .prev').onclick = () => stepPhoto(-1);
+  $('#viewer .next').onclick = () => stepPhoto(1);
+  $('#viewer .close').onclick = () => viewer.close();
+  swipe($('#viewer img'), stepPhoto);
+}
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && menu.classList.contains('open')) {
     toggleMenu(false);
     $('.burger').focus();
   }
-  if (!viewer.open) return;
+  if (!viewer?.open) return;
   if (e.key === 'ArrowLeft') stepPhoto(-1);
   if (e.key === 'ArrowRight') stepPhoto(1);
 });
@@ -138,7 +184,6 @@ if (strip) {
 }
 
 // Keep navigation available even when motion is disabled or the browser lacks IntersectionObserver.
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const mast = $('header');
 const scene = $('.hero, .billboard');
 let frame;

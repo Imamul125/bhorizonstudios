@@ -16,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/bh.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="home.css?v=4">
+  <link rel="stylesheet" href="home.css?v=5">
   <script defer src="gallery-data.js?v=3"></script>
-  <script defer src="home.js?v=3"></script>
+  <script defer src="home.js?v=5"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -63,6 +63,9 @@
       </div>
       <div class="wrap controls">
         <button class="circle prev" aria-label="Previous featured game"><svg><use href="#back"/></svg></button>
+        <button class="circle rotation" aria-label="Pause featured games" title="Pause featured games" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14" stroke-width="3"/><path class="resume" d="M6 4l13 8-13 8Z" fill="currentColor"/></svg>
+        </button>
         <button class="circle next" aria-label="Next featured game"><svg><use href="#next"/></svg></button>
         <div class="progress" aria-hidden="true"><b>01</b><i></i>02</div>
         <div class="picks">

@@ -382,3 +382,19 @@ h2,.product h2{font:650 clamp(42px,4vw,68px)/1.1 "Segoe UI",Arial,sans-serif;let
  .hero .slide:after{background:linear-gradient(0deg,var(--bg) 26%,#0b0c0ee3 46%,transparent 72%)}
  .hero .stage,.hero .slide:nth-child(2) .stage{height:68%}
 }
+
+/* Featured slideshow */
+.rotation .resume,.rotation.paused .pause{display:none}
+.rotation.paused .resume{display:block}
+.rotation{color:var(--gold)}
+@media(min-width:761px) and (max-width:950px){
+  .controls .progress{display:none}
+}
+@media(max-width:410px){
+  .controls .picks img{display:none}
+  .controls .picks{gap:10px}
+}
+@media(max-width:350px){
+  .controls{gap:5px}
+  .controls .picks button{font-size:11px}
+}

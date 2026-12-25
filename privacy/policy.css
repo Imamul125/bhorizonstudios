@@ -1,55 +1,103 @@
-/* Privacy pages: reuse style.css (fonts, colours, .wrap, footer) and add a simple reading layout. */
-
-.pnav { border-bottom: 1px solid var(--line); background: rgba(255, 255, 255, 0.92); position: sticky; top: 0; z-index: 10;
-    backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
-.pnav-inner { display: flex; align-items: center; justify-content: space-between; height: 48px; }
-.pnav nav { display: flex; gap: 24px; }
-.pnav nav a { color: var(--text); font-size: 13px; opacity: 0.85; }
-.pnav nav a:hover { opacity: 1; text-decoration: none; }
-
-.policy { max-width: calc(760px + var(--gutter) * 2); padding-top: 64px; padding-bottom: 96px; }
-.policy h1 { font-size: 48px; line-height: 1.08; font-weight: 600; letter-spacing: -0.003em; }
-.policy-eyebrow { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
-.policy-eyebrow a { color: var(--muted); }
-.policy-covers { margin-top: 14px; font-size: 21px; line-height: 1.38; color: var(--muted); }
-
-.policy-body { margin-top: 48px; }
-.policy-body h2 { margin: 44px 0 12px; font-size: 28px; line-height: 1.14; font-weight: 600; letter-spacing: 0.004em; }
-.policy-body h3 { margin: 28px 0 8px; font-size: 19px; line-height: 1.21; font-weight: 600; }
-.policy-body p { margin: 0 0 14px; }
-.policy-body ul { margin: 0 0 18px; padding-left: 22px; list-style: disc; }
-.policy-body li { margin-bottom: 6px; }
-.policy-body li::marker { color: var(--fine); }
-.policy-body a { overflow-wrap: anywhere; }
-.policy-date { margin-top: 36px !important; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-
-.policy:has(.policy-hub) { max-width: calc(880px + var(--gutter) * 2); }
-.policy-hub { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 44px; }
-.policy-card {
-    display: flex; align-items: center; gap: 18px;
-    padding: 20px 22px; border-radius: var(--radius);
-    background: #fff; color: var(--text);
-    border: 1px solid #e8e8ed;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 20px rgba(0, 0, 0, 0.05);
-    transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+/* Shared header, footer, palette and typography come from home.css. */
+.privacy header { background: #0b0c0ef5; backdrop-filter: blur(18px); }
+.policy {
+  max-width: 790px;
+  padding: calc(var(--bar) + clamp(42px, 5vw, 78px)) 0 clamp(58px, 6vw, 100px);
+  overflow-wrap: anywhere;
 }
-.policy-card:hover { text-decoration: none; transform: translateY(-2px);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05), 0 14px 32px rgba(0, 0, 0, 0.09); }
-.policy-card img { width: 64px; height: 64px; flex-shrink: 0; border-radius: 15px; object-fit: cover;
-    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.12); }
-.policy-card-text { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
-.policy-card-text b { font-size: 17px; line-height: 1.24; font-weight: 600; }
-.policy-card-text small { font-size: 14px; color: var(--muted); }
-.policy-card-go { display: inline-flex; align-items: center; gap: 4px; color: var(--link); font-size: 14px; white-space: nowrap; }
-.policy-card:hover .policy-card-go svg { transform: translateX(2px); }
-.policy-card-go svg { transition: transform 0.25s var(--ease); }
-.policy-contact { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
-
-@media (max-width: 734px) {
-    .policy { padding-top: 40px; padding-bottom: 64px; }
-    .policy h1 { font-size: 34px; }
-    .policy-covers { font-size: 19px; }
-    .policy-body h2 { font-size: 24px; }
-    .policy-hub { grid-template-columns: 1fr; gap: 24px; }
-    .pnav nav { gap: 16px; }
+.policy:has(.policy-hub) { max-width: 1080px; }
+.policy h1 {
+  margin: 0;
+  font: 650 clamp(38px, 4.5vw, 66px)/1.08 "Segoe UI", Arial, sans-serif;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.policy-eyebrow { margin-bottom: 22px; }
+.policy-eyebrow a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: var(--gold);
+}
+.policy-eyebrow a:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  transform: rotate(45deg);
+}
+.policy-covers { margin-top: 16px; color: var(--dim); font-size: clamp(17px, 1.45vw, 21px); }
+.policy h2 {
+  margin: 42px 0 16px;
+  font-size: clamp(25px, 2.3vw, 33px);
+  letter-spacing: -.03em;
+  line-height: 1.22;
+}
+.policy-body {
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+  font-size: 17px;
+  line-height: 1.78;
+  color: #d0d1d6;
+}
+.policy-body h2, .policy-body h3, .policy-body b, .policy-body strong { color: #faf9f6; }
+.policy-body h3 { margin: 28px 0 10px; font-size: 20px; }
+.policy-body > :first-child { margin-top: 0; }
+.policy-body p { margin-bottom: 16px; }
+.policy-body ul, .policy-body ol { margin: 0 0 20px; padding-left: 24px; }
+.policy-body li { margin-bottom: 7px; padding-left: 4px; }
+.policy-body li::marker { color: var(--gold); }
+.policy-body a, .policy-contact a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.policy p a:hover, .policy li a:hover { color: #fff; }
+.policy-date, .policy-contact {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  color: var(--dim);
+  font-size: 15px;
+}
+.policy-hub { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.policy-card {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 20px 22px;
+  border-radius: 18px;
+  border: 1px solid #ffffff1c;
+  background: #141519;
+  transition: border-color .22s, background .22s;
+}
+.policy-card:hover { border-color: var(--gold); background: #1c1d21; }
+.policy-card img { flex: none; border-radius: 15px; object-fit: cover; }
+.policy-card-text { flex: 1; min-width: 0; line-height: 1.3; }
+.policy-card-text b { display: block; font-size: 20px; letter-spacing: -.025em; }
+.policy-card-text small { display: block; margin-top: 5px; font-size: 14px; font-weight: 400; color: var(--dim); }
+.policy-card-go {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 50%;
+  border: 1px solid #ffffff38;
+  font-size: 0;
+  color: var(--gold);
+}
+.policy-card-go svg { width: 16px; height: 16px; }
+.policy-card:hover .policy-card-go { background: var(--gold); color: var(--bg); }
+@media (max-width: 850px) {
+  .policy-hub { grid-template-columns: 1fr; gap: 12px; }
+  .policy-card { padding: 15px; gap: 14px; border-radius: 15px; }
+  .policy-card img { width: 52px; height: 52px; border-radius: 12px; }
+  .policy-card-text b { font-size: 18px; }
+  .policy-card-text small { font-size: 13px; }
+  .policy-body { font-size: 16px; margin-top: 26px; padding-top: 24px; }
+  .policy h2 { margin: 32px 0 14px; }
+}
+@media (max-width: 410px) {
+  .policy-card { padding: 13px; gap: 11px; }
+  .policy-card-go { width: 30px; height: 30px; }
 }
