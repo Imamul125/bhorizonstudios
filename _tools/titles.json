@@ -1,0 +1,244 @@
+{
+  "lastshell": {
+    "name": "Last Shell",
+    "genre": "Multiplayer bluffing",
+    "policy": "last-shell",
+    "shots": [
+      [
+        "games/shell-1.webp",
+        "Call their bluff"
+      ],
+      [
+        "games/shell-2.webp",
+        "Play with friends around a four-seat table"
+      ],
+      [
+        "games/shell-3.webp",
+        "Live round or blank?"
+      ],
+      [
+        "games/shell-4.webp",
+        "Confession and Veil ability cards"
+      ],
+      [
+        "games/shell-5.webp",
+        "A mask begins to crack"
+      ],
+      [
+        "games/shell-6.webp",
+        "The Last Shell game table"
+      ]
+    ],
+    "slug": "last-shell",
+    "mode": "Four players",
+    "banner": "shell",
+    "cover": "shell-cover",
+    "alt": "A crack spreads across an ivory mask",
+    "pitch": "Everyone loads a live round or a blank in secret. Read the table and keep your mask intact.",
+    "steps": [
+      [
+        "A secret choice",
+        "You see your own round before it goes in. Only your rivals know what they added."
+      ],
+      [
+        "Play your hand",
+        "Confession reveals one rival’s choice. Veil protects your mask from the next live hit this round."
+      ],
+      [
+        "Last mask wins",
+        "The third hit shatters a mask. Outlast the other three players to win the table."
+      ]
+    ]
+  },
+  "killcode": {
+    "name": "Kill Code",
+    "genre": "Typing action",
+    "policy": "kill-code",
+    "apple": "kill-code-typing-battle/id6823431919",
+    "android": "killcode",
+    "shots": [
+      [
+        "games/code-1.webp",
+        "Crack their code"
+      ],
+      [
+        "games/code-2.webp",
+        "An exposed visor"
+      ],
+      [
+        "games/code-3.webp",
+        "Protect your own code"
+      ],
+      [
+        "games/code-4.webp",
+        "Team battle on the water"
+      ],
+      [
+        "games/code-5.webp",
+        "Raid the ship"
+      ],
+      [
+        "games/code-6.webp",
+        "Find the key"
+      ],
+      [
+        "games/code-7.webp",
+        "Guard the captain"
+      ]
+    ],
+    "slug": "kill-code",
+    "mode": "Online multiplayer",
+    "banner": "code",
+    "cover": "code-small",
+    "alt": "A rival wearing the code 845",
+    "pitch": "Your visor gives away three digits. Read a rival’s code and type it before they spot yours.",
+    "steps": [
+      [
+        "Read the visor",
+        "Find a rival and catch the three digits on their visor, even as they run past you."
+      ],
+      [
+        "Type to strike",
+        "Enter their code on your keypad. Turn away or duck behind cover to keep yours hidden."
+      ],
+      [
+        "Bring your friends",
+        "Join Quick Play or create a private room and share the code with your group."
+      ]
+    ]
+  },
+  "lastbrick": {
+    "name": "Last Brick 3D",
+    "genre": "Physics puzzle",
+    "policy": "games",
+    "apple": "last-brick-cat-rescue-puzzle/id6814111682",
+    "android": "lastbrick",
+    "shots": [
+      [
+        "lastbrick_ss1.jpg",
+        "A brick tower"
+      ],
+      [
+        "lastbrick_ss2.jpg",
+        "Removing bricks"
+      ],
+      [
+        "lastbrick_ss3.jpg",
+        "A tower puzzle"
+      ],
+      [
+        "3rd.png",
+        "Explosive bricks"
+      ]
+    ],
+    "slug": "last-brick",
+    "mode": "Cat rescue",
+    "banner": "lastbrick-banner",
+    "cover": "lastbrick-card",
+    "alt": "A startled gray cat tumbling past a brick tower",
+    "pitch": "A cat is balancing on a tower of loose bricks. Which block can you pull away safely?",
+    "steps": [
+      [
+        "Study the stack",
+        "Look for gaps and overhangs. A single brick might be supporting the entire tower."
+      ],
+      [
+        "Make a move",
+        "Tap a brick to remove it and watch how the weight shifts."
+      ],
+      [
+        "Save the cat",
+        "Keep the cat balanced as the stack shrinks. Let the blocks settle before you make the next move."
+      ]
+    ]
+  },
+  "arrowescape": {
+    "name": "Arrow Escape: Time Trap",
+    "genre": "Maze puzzle",
+    "policy": "games",
+    "android": "arrowescape",
+    "shots": [
+      [
+        "screenshot3.jpg",
+        "Arrow puzzle"
+      ],
+      [
+        "screenshot5.jpg",
+        "Maze levels"
+      ],
+      [
+        "screenshot2.jpg",
+        "Challenges"
+      ],
+      [
+        "screenshot4.jpg",
+        "Leaderboards"
+      ]
+    ],
+    "slug": "arrow-escape",
+    "mode": "Timed challenges",
+    "banner": "arrowescape-banner",
+    "cover": "arrowescape-card",
+    "alt": "Glowing arrows around a stopwatch in a dark maze",
+    "pitch": "Every arrow needs a clear path. Find the right order to untangle the maze before the clock runs out.",
+    "steps": [
+      [
+        "Trace a path",
+        "Follow the direction of an arrow and check what stands between it and the exit."
+      ],
+      [
+        "Clear the maze",
+        "Start with the free arrows. Each one you remove opens up new routes."
+      ],
+      [
+        "Beat the clock",
+        "Look one move ahead. A short path can free several longer ones while the timer is running."
+      ]
+    ]
+  },
+  "mindolock": {
+    "name": "Mindolock",
+    "genre": "Brain training",
+    "policy": "mindolock",
+    "apple": "mindolock-brain-training/id6812595599",
+    "android": "mindolock",
+    "shots": [
+      [
+        "mindolock_ss1.jpg",
+        "Memory training"
+      ],
+      [
+        "mindolock_ss4.jpg",
+        "Focus exercise"
+      ],
+      [
+        "mindolock_ss2.jpg",
+        "Sequence exercise"
+      ],
+      [
+        "mindolock_ss3.jpg",
+        "Training results"
+      ]
+    ],
+    "slug": "mindolock",
+    "mode": "Memory & focus",
+    "banner": "mindolock-banner",
+    "cover": "mindolock-card",
+    "alt": "A luminous brain against waves of teal light",
+    "pitch": "Practice recall, focus and visual observation with short exercises that fit into your day.",
+    "steps": [
+      [
+        "Remember a sequence",
+        "Watch a pattern and try to reproduce it from memory."
+      ],
+      [
+        "Focus on timing",
+        "Follow the rhythm of a short attention exercise and time each tap."
+      ],
+      [
+        "Review your results",
+        "Check your streaks and compare your recent sessions. Choose what to practice next."
+      ]
+    ]
+  }
+}
