@@ -207,9 +207,29 @@ if (!reduced.matches && 'IntersectionObserver' in window) {
       observer.unobserve(entry.target);
     }
   },{rootMargin:'0px 0px -4% 0px'});
-  for (const block of all('.section-bar, .tile, .studio .wrap, .contact, .guide li, .media .strip, .more h2')) {
+  for (const block of all('.section-bar, .overview, .questions, .tile, .studio .wrap, .contact, .guide li, .media .strip, .more h2')) {
     if (block.getBoundingClientRect().top < innerHeight * 0.92) continue;
     block.classList.add('reveal');
     observer.observe(block);
   }
+}
+
+// Each chapter opens its own screenshot in the existing full-screen viewer.
+const chapters = all('.chapter button');
+if (chapters.length) {
+  const art = $('.illustration');
+  const image = art.querySelector('img');
+  function selectChapter(selected) {
+    for (const button of chapters) {
+      button.setAttribute('aria-expanded', String(button === selected));
+      button.setAttribute('aria-disabled', String(button === selected));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected;
+    }
+    art.dataset.index = selected.dataset.shot;
+    art.setAttribute('aria-label', 'Enlarge ' + selected.dataset.alt);
+    image.src = selected.dataset.src;
+    image.alt = selected.dataset.alt;
+  }
+  for (const button of chapters) button.onclick = () => selectChapter(button);
+  selectChapter(chapters[0]);
 }

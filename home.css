@@ -398,3 +398,75 @@ h2,.product h2{font:650 clamp(42px,4vw,68px)/1.1 "Segoe UI",Arial,sans-serif;let
   .controls{gap:5px}
   .controls .picks button{font-size:11px}
 }
+
+/* Individual game and app guides */
+.product{--accent:var(--tint,var(--gold));--glow:var(--mist,#492a17)}
+.product.killcode{--accent:#67e8ff;--glow:#10334a}
+.product.lastbrick{--accent:#ffba70;--glow:#632e14}
+.product .kicker,.product .guide li span{color:var(--accent)}
+.product .summary .pitch{font-size:clamp(18px,1.45vw,23px)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin-block:0;padding:30px 0}
+.facts div{padding:2px 12%;border-left:1px solid var(--line)}
+.facts div:first-child{padding-left:0;border:0}
+.facts dt{font-size:12px;color:var(--dim);font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.facts dd{margin:6px 0 0;font-size:clamp(19px,2vw,32px);font-weight:650;line-height:1.25;letter-spacing:-.03em}
+.overview{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(54px,6vw,102px) 0 30px}
+.overview-copy{min-width:0}
+.product .overview h2{font-size:clamp(35px,3.65vw,60px);margin:20px 0;text-wrap:balance}
+.overview-copy>p:not(.kicker),.questions p,.chapter p,.product .guide p{font-size:clamp(16px,1.17vw,19px);line-height:1.7;color:#c1c3ca}
+.chapters{margin-top:30px}
+.chapter,.questions details{border-top:1px solid var(--line)}
+.chapter:last-child,.questions details:last-child{border-bottom:1px solid var(--line)}
+.chapter button,.questions summary{position:relative;width:100%;display:flex;align-items:center;text-align:left;gap:18px;line-height:1.35;font-size:clamp(18px,1.5vw,24px);letter-spacing:-.02em;font-weight:600;padding:20px 32px 20px 0;cursor:pointer}
+.chapter button span{font:22px Bebas;color:#999ca6;letter-spacing:.05em}
+.chapter button[aria-expanded=true] span,.chapter button:hover,.questions summary:hover,.questions details[open] summary{color:var(--accent)}
+.chapter button[aria-disabled=true]{cursor:default}
+.chapter button:after,.questions summary:after{content:"+";position:absolute;right:4px;font-size:25px;color:var(--accent);font-weight:400}
+.chapter button[aria-expanded=true]:after,.questions details[open] summary:after{content:"−"}
+.chapter p,.questions p{padding-bottom:24px;text-wrap:pretty;max-width:68ch}
+.illustration{position:relative;display:grid;place-items:center;width:100%;cursor:zoom-in;border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,var(--glow),#111216 92%);box-shadow:inset 0 0 0 1px #ffffff14}
+.illustration img{object-fit:contain;transition:transform .35s ease}
+.illustration:hover img{transform:scale(1.02)}
+.illustration svg{position:absolute;right:18px;bottom:18px;background:#0d0e11b8;color:white;border:1px solid #ffffff69;width:40px;height:40px;padding:9px;border-radius:50%}
+.tall-art{padding:35px 0}
+.tall-art img{height:clamp(430px,37vw,605px);border-radius:16px;box-shadow:0 15px 30px #0007}
+.land-art img{width:100%;aspect-ratio:2.173}
+.land-art{align-self:center}
+.questions{display:grid;grid-template-columns:1fr 1.4fr;column-gap:6%;padding-block:68px 30px}
+.questions summary{list-style:none}
+.questions summary::-webkit-details-marker{display:none}
+.questions summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.questions .help{grid-column:1/-1;gap:18px 32px;padding-top:40px}
+.questions .help a,.questions .help button{font-size:16px}
+.product .guide ol{margin-bottom:0}
+@media(min-width:1021px){
+ .product .billboard .wrap{min-height:clamp(520px,40vw,715px)}
+ .strip.landscape .preview{flex-basis:calc((100% - 20px)/2)}
+ .strip.portrait .preview{flex-basis:calc((100% - 60px)/4)}
+ .guide,.media,.more{padding-block:74px}
+}
+@media(max-width:950px){
+ .overview,.questions{grid-template-columns:1fr;gap:30px}
+ .overview-copy{max-width:740px}
+ .questions .help{padding:0}
+ .tall-art img{height:400px}
+}
+@media(max-width:760px){
+ .facts{padding:20px 0;margin-top:30px}
+ .facts dt{font-size:10px;letter-spacing:.055em}
+ .facts dd{font-size:clamp(15px,4vw,20px);text-wrap:balance}
+ .facts div{padding:0 9px}
+ .facts div:last-child{padding-right:0}
+ .product .summary .pitch{font-size:16px}
+ .product .overview h2{font-size:34px;margin:16px 0}
+ .overview{padding:42px 0 12px;gap:22px}
+ .chapter button,.questions summary{padding-block:17px}
+ .chapter button span{font-size:19px}
+ .illustration{border-radius:14px}
+ .illustration svg{width:32px;height:32px;right:11px;bottom:11px;padding:6px}
+ .tall-art{padding:20px 0}
+ .tall-art img{height:min(95vw,425px)}
+ .questions{padding:42px 0 24px;gap:24px}
+ .questions .help{gap:16px 24px}
+ .questions .help a,.questions .help button{font-size:15px}
+}

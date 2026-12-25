@@ -84,6 +84,17 @@ for (const [key,g] of all) {
   const similar=all.filter(([other])=>other!==key && app(other)===app(key)).slice(0,2);
   const gallery=g.shots.map(([file,alt],i)=>`<button class="preview" data-gallery="${key}" data-index="${i}" aria-label="Open image ${i+1}, ${alt}"><img loading="lazy" src="../images/${thumb(file)}" alt="${alt}"></button>`).join('\n        ');
   const steps=g.steps.map(([name,desc],i)=>`<li><span>0${i+1}</span><h3>${name}</h3><p>${desc}</p></li>`).join('\n        ');
+  const facts = g.facts.map(([label,value])=>`<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join('\n        ');
+  const topics = g.topics.map(([label,copy,num],i)=>{
+    const [file,alt] = g.shots[num-1];
+    return `<div class="chapter">
+            <h3><button type="button" aria-controls="topic-${i}" aria-expanded="${i===0}" data-shot="${num-1}" data-src="../images/${thumb(file)}" data-alt="${escape(alt)}"><span>0${i+1}</span>${escape(label)}</button></h3>
+            <p id="topic-${i}">${escape(copy)}</p>
+          </div>`;
+  }).join('\n          ');
+  const first = g.topics[0][2]-1;
+  const [initial,caption] = g.shots[first];
+  const questions = g.faq.map(([question,answer])=>`<details><summary>${escape(question)}</summary><p>${escape(answer)}</p></details>`).join('\n        ');
   const menu=released(g)?stores(g):button('#preview','See screenshots','arrow');
   const html=`${header}  <main>
     <section class="billboard">
@@ -98,6 +109,23 @@ for (const [key,g] of all) {
         </div>
       </div>
     </section>
+    <dl class="wrap facts">
+        ${facts}
+    </dl>
+    <section class="wrap overview" aria-labelledby="overview-heading">
+      <div class="overview-copy">
+        <p class="kicker">Explore ${escape(g.name)}</p>
+        <h2 id="overview-heading">${escape(g.headline)}</h2>
+        <p>${escape(g.about)}</p>
+        <div class="chapters">
+          ${topics}
+        </div>
+      </div>
+      <button class="illustration ${['lastshell','killcode'].includes(key)?'land-art':'tall-art'}" data-gallery="${key}" data-index="${first}" aria-label="Enlarge ${escape(caption)}">
+        <img loading="lazy" src="../images/${thumb(initial)}" alt="${escape(caption)}">
+        ${icon('go')}
+      </button>
+    </section>
     <section class="wrap media" id="preview">
       <div class="section-bar"><h2>Screenshots</h2>
         <div class="pager"><button aria-label="Previous screenshots" class="circle prev">${icon('back')}</button><button aria-label="Next screenshots" class="circle next">${icon('next')}</button></div>
@@ -106,11 +134,17 @@ for (const [key,g] of all) {
         ${gallery}
       </div>
     </section>
-    <section class="wrap guide">
+    <section class="wrap guide" id="guide">
       <h2>${app(key)?'Inside the app':'How to play'}</h2>
       <ol>
         ${steps}
       </ol>
+    </section>
+    <section class="wrap questions">
+      <h2>Common questions</h2>
+      <div>
+        ${questions}
+      </div>
       <div class="help">
         <a href="mailto:bhorizonstudios@gmail.com?subject=${encodeURIComponent(g.name+' support')}">Contact support ${icon('go')}</a>
         <a href="../privacy/${g.policy}/">Privacy policy ${icon('go')}</a>

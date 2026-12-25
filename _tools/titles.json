@@ -48,6 +48,53 @@
         "Last mask wins",
         "The third hit shatters a mask. Outlast the other three players to win the table."
       ]
+    ],
+    "facts": [
+      [
+        "Table",
+        "4 players"
+      ],
+      [
+        "Game type",
+        "Bluffing"
+      ],
+      [
+        "Mask limit",
+        "3 hits"
+      ]
+    ],
+    "headline": "Who put a live round in the chamber?",
+    "about": "You know what you loaded. The other three players know what they loaded. When everyone sounds certain, the most useful clue might be the one detail someone has changed since the last turn.",
+    "topics": [
+      [
+        "Read the table",
+        "Listen for claims that don’t fit what you put in. If you loaded a live round, you already know nobody can promise a completely safe chamber.",
+        2
+      ],
+      [
+        "Ask for a confession",
+        "Use Confession to check one rival’s choice. Knowing what they loaded can help you decide whose story to trust when the rest of the table disagrees.",
+        4
+      ],
+      [
+        "Protect a cracked mask",
+        "Veil shields your mask from the next live hit this round. Use it while the risk is high or save it for a turn when one more crack could end your game.",
+        5
+      ]
+    ],
+    "faq": [
+      [
+        "Can I see what the others loaded?",
+        "Their choices stay secret unless you use Confession to reveal one. You always know your own choice."
+      ],
+      [
+        "How does a player win?",
+        "A mask breaks on its third hit. Keep yours intact until it’s the only one left."
+      ],
+      [
+        "Where can I download Last Shell?",
+        "Last Shell is coming soon. You can preview the table, masks and ability cards in the screenshots below."
+      ]
     ]
   },
   "killcode": {
@@ -105,6 +152,53 @@
         "Bring your friends",
         "Join Quick Play or create a private room and share the code with your group."
       ]
+    ],
+    "facts": [
+      [
+        "Team raids",
+        "4 vs 4"
+      ],
+      [
+        "Other modes",
+        "Solo & Duo"
+      ],
+      [
+        "Platforms",
+        "iOS & Android"
+      ]
+    ],
+    "headline": "One ship. Two ways to win.",
+    "about": "As a raider, you need the key to the captain’s shield. As a defender, you need to get the ship home. When the teams switch sides, the hiding place you just discovered could be the first place your rivals look.",
+    "topics": [
+      [
+        "Board the ship",
+        "Take a hoverboard across the water and look for a way onto the deck. Split up to search for the key, or stay together so a teammate can cover you while you type.",
+        5
+      ],
+      [
+        "Break the shield",
+        "Find the key that takes down the captain’s shield. On defense, move the key crate to make the raiders search again while your captain heads for the harbor.",
+        6
+      ],
+      [
+        "Keep the captain safe",
+        "Watch the approaches to the captain. A decoy can lure an opponent into typing the wrong code, buying your team a few seconds to turn the fight around.",
+        7
+      ]
+    ],
+    "faq": [
+      [
+        "Does my number stay the same?",
+        "A successful elimination gives you a fresh code. You can also use Code Scramble if you think someone has already memorized your digits."
+      ],
+      [
+        "Can I play without a full raid team?",
+        "Yes. In Solo, every other agent is a rival. In Duo, one of you can watch for danger while the other lines up a code. Both modes are online."
+      ],
+      [
+        "How do I invite friends?",
+        "Create a private room and send your friends the room code. Choose Quick Play when you want to jump into a match."
+      ]
     ]
   },
   "lastbrick": {
@@ -136,11 +230,11 @@
       ]
     ],
     "slug": "last-brick",
-    "mode": "Cat rescue puzzle",
+    "mode": "Cat rescue",
     "banner": "lastbrick-banner",
     "cover": "lastbrick-card",
     "alt": "A startled gray cat tumbling past a brick tower",
-    "pitch": "Pull the bricks out one at a time. Can you bring the kitten down without toppling the tower?",
+    "pitch": "Slide bricks out of a shaky tower and land the kitten’s block on the pedestal to set it free.",
     "steps": [
       [
         "Study the stack",
@@ -152,7 +246,54 @@
       ],
       [
         "Save the cat",
-        "Keep the cat balanced as the stack shrinks. Let the blocks settle before you make the next move."
+        "Guide the cat’s block onto the pedestal before your moves or time run out."
+      ]
+    ],
+    "facts": [
+      [
+        "Puzzles",
+        "325 levels"
+      ],
+      [
+        "Locations",
+        "100 settings"
+      ],
+      [
+        "Platforms",
+        "iOS & Android"
+      ]
+    ],
+    "headline": "Plan a soft landing.",
+    "about": "Your kitten is trapped inside a block high above a pedestal. Every brick you remove changes the center of gravity. The trick is getting the cat’s block all the way down with somewhere safe to land.",
+    "topics": [
+      [
+        "Look around the back",
+        "Rotate the tower before making your first move. A brick that looks stuck from the front may have an open end on the other side.",
+        2
+      ],
+      [
+        "Choose speed or stability",
+        "A quick series of taps earns combo coins. If the stack starts to lean, give it a moment to settle and check the clock and your remaining moves.",
+        4
+      ],
+      [
+        "Rescue two cats",
+        "Later towers can have two cats. Trace a landing path for each one before you remove a shared support. Coins unlock more pets as you explore new settings.",
+        5
+      ]
+    ],
+    "faq": [
+      [
+        "Why won’t a brick slide out?",
+        "Check both ends. If another piece blocks each end, remove one of those obstacles first."
+      ],
+      [
+        "What counts as a rescue?",
+        "Bring the block containing the cat down to the pedestal. On a two-cat tower, both need a safe landing."
+      ],
+      [
+        "What else can I collect?",
+        "Complete quests to earn rewards, collect badges and spend coins on more pets."
       ]
     ]
   },
@@ -205,6 +346,53 @@
       [
         "Beat the clock",
         "Look one move ahead. A short path can free several longer ones while the timer is running."
+      ]
+    ],
+    "facts": [
+      [
+        "Mazes",
+        "700 levels"
+      ],
+      [
+        "Warm-up",
+        "6 mazes"
+      ],
+      [
+        "Platform",
+        "Android"
+      ]
+    ],
+    "headline": "Find the move that frees the maze.",
+    "about": "Start with six warm-up mazes to learn which way each arrow travels. Once the countdown begins, look for the move that clears the most space for your next tap.",
+    "topics": [
+      [
+        "Follow the tip",
+        "Trace a straight line from the arrowhead to the edge. Even a winding arrow needs a clear exit in the direction its tip points.",
+        1
+      ],
+      [
+        "Save your hearts",
+        "If an arrow crosses the exit line, follow that arrow’s tip instead. Working backward through the blockers can reveal a safe move without risking a heart.",
+        3
+      ],
+      [
+        "Make every second count",
+        "Free a long arrow through the middle and check the gaps it leaves. A fast finish and a solution without hints can earn bonus points.",
+        6
+      ]
+    ],
+    "faq": [
+      [
+        "What happens if I tap a blocked arrow?",
+        "It bounces back and you lose a heart. You can look for a different path before tapping again."
+      ],
+      [
+        "What does a hint show?",
+        "A hint highlights one arrow that can leave safely. Check which paths open up after it slides away."
+      ],
+      [
+        "Can I compare scores?",
+        "Use the Google Play Games leaderboard to compare scores. You can also unlock achievements and badges as you progress."
       ]
     ]
   },
@@ -264,7 +452,54 @@
         "Review your response time after a round or settle into a guided breathing exercise."
       ]
     ],
-    "kind": "app"
+    "kind": "app",
+    "facts": [
+      [
+        "Exercises",
+        "4 games"
+      ],
+      [
+        "Workout",
+        "5 minutes"
+      ],
+      [
+        "Platforms",
+        "iOS & Android"
+      ]
+    ],
+    "headline": "What can you remember in five minutes?",
+    "about": "Pick one exercise for a quick round or run all four in a workout. See whether a pattern of lights, a list of names or a moving target makes you slow down and take a second look.",
+    "topics": [
+      [
+        "Remember a pair of names",
+        "In Recall, read the names before they disappear and type them from memory. Focus gives you a visual version of the challenge with a sequence of illuminated tiles.",
+        3
+      ],
+      [
+        "Count what you see",
+        "Concentration asks you to pick out a shape in a crowd. Study the scene while it’s visible, then answer from memory once it vanishes.",
+        4
+      ],
+      [
+        "Wait for the right speed",
+        "In Patience, a pendulum gradually slows. Tap when you think it has reached the target speed, then check the result to see how close you came.",
+        5
+      ]
+    ],
+    "faq": [
+      [
+        "What does Cognitive Age mean?",
+        "It’s a game score based on your age group and exercise results. It has no diagnostic or medical use."
+      ],
+      [
+        "Do I need a subscription?",
+        "The opening challenge shows your score and a suggested plan. Ongoing training requires Mindolock Pro. Monthly and yearly options are available."
+      ],
+      [
+        "Can I finish with a quieter activity?",
+        "Choose guided breathing after a workout and listen to rain or ocean sounds as you follow the timer."
+      ]
+    ]
   },
   "qiyamo": {
     "name": "Qiyamo",
@@ -311,7 +546,54 @@
       ]
     ],
     "kind": "app",
-    "country": "in"
+    "country": "in",
+    "facts": [
+      [
+        "Prayer log",
+        "5 daily prayers"
+      ],
+      [
+        "Counting",
+        "Apple Watch"
+      ],
+      [
+        "Companion",
+        "iPhone"
+      ]
+    ],
+    "headline": "Keep count from your wrist.",
+    "about": "Practice two rakahs so Qiyamo can learn how you stand, bow, prostrate and sit. Once you start a prayer, the watch follows your movements at your pace. Your phone can stay off the prayer mat.",
+    "topics": [
+      [
+        "Check the count by touch",
+        "Tap the rakah number on your watch to feel the count as a sequence of taps. Three taps means you’re on the third rakah. The watch continues counting with your wrist lowered.",
+        1
+      ],
+      [
+        "Follow a routine",
+        "Set the sequence of Sunnah and Fard for a prayer. The watch moves between the parts of your routine, and your iPhone keeps a record alongside prayer times and prayers to make up.",
+        3
+      ],
+      [
+        "Make a little time to reflect",
+        "Open Grateful on your iPhone to read a verse and record something you’re thankful for. The Miracle section offers short illustrated Quran stories with sources to explore.",
+        5
+      ]
+    ],
+    "faq": [
+      [
+        "Do I need an Apple Watch?",
+        "You need a watch for automatic rakah counting. On iPhone you can check prayer times, keep a prayer log and use the gratitude journal."
+      ],
+      [
+        "Can I turn reminders off?",
+        "Yes. You can switch off reminders or enable optional spoken prompts. A reminder tells you which movement the watch detected. It does not give a religious ruling."
+      ],
+      [
+        "Does the watch account for different prayer lengths?",
+        "Yes. Select the prayer before you start. For example, Qiyamo expects three rakahs for Maghrib, so it recognizes the sitting after the second rakah as an intermediate step."
+      ]
+    ]
   },
   "rowtrail": {
     "name": "RowTrail",
@@ -361,6 +643,53 @@
         "Offline storage on your device"
       ]
     ],
-    "kind": "app"
+    "kind": "app",
+    "facts": [
+      [
+        "Patterns",
+        "PDF, photo & text"
+      ],
+      [
+        "Connection",
+        "Works offline"
+      ],
+      [
+        "Devices",
+        "iPhone & Watch"
+      ]
+    ],
+    "headline": "Come back to the right row.",
+    "about": "Put a project down halfway through a pattern and open it again with your row count and place on the page together. A large tap area lets you count while you’re still holding your hook or needles.",
+    "topics": [
+      [
+        "Bring a paper pattern",
+        "Photograph several pages in order. Use the level guide to hold your phone straight and rotate any page afterward. You can also open a PDF or paste written instructions.",
+        3
+      ],
+      [
+        "Count from your wrist",
+        "Tap your Apple Watch at the end of a row. If your iPhone is in another room, your count syncs when the devices reconnect. A stronger vibration lets you know you reached your target.",
+        2
+      ],
+      [
+        "Follow a chart upward",
+        "Move and resize the marker over the line you’re working on. With Pro it can follow your count down a written pattern or up a chart, while linked counters track repeats.",
+        1
+      ]
+    ],
+    "faq": [
+      [
+        "What’s included for free?",
+        "Start one project and count rows on iPhone and Apple Watch. Pro adds unlimited projects, automatic marker movement and extra counters that you can link together."
+      ],
+      [
+        "Can I use it without internet?",
+        "Yes. Projects stay on your devices and you can count offline without creating an account."
+      ],
+      [
+        "Does RowTrail include patterns?",
+        "Bring your own crochet or knitting pattern. RowTrail helps you keep your place, track progress and set reminders for the days you want to stitch."
+      ]
+    ]
   }
 }
