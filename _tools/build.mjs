@@ -146,7 +146,7 @@ for (const [key,g] of all) {
         ${questions}
       </div>
       <div class="help">
-        <a href="mailto:bhorizonstudios@gmail.com?subject=${encodeURIComponent(g.name+' support')}">Contact support ${icon('go')}</a>
+        <a href="mailto:support@bhorizonstudios.com?subject=${encodeURIComponent(g.name+' support')}">Contact support ${icon('go')}</a>
         <a href="../privacy/${g.policy}/">Privacy policy ${icon('go')}</a>
         ${key==='lastshell'?`<a href="../privacy/last-shell/delete-account/">Delete account ${icon('go')}</a>`:''}
         <button class="share">Copy page link</button>
