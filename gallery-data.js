@@ -68,24 +68,28 @@ const catalog = {
   },
   "lastbrick": {
     "id": "lastbrick",
-    "name": "Last Brick 3D",
+    "name": "Last Brick",
     "slug": "last-brick",
     "shots": [
       [
-        "lastbrick_ss1.jpg",
-        "A brick tower"
+        "releases/lastbrick-1.webp",
+        "Rescue the kitten on the brick tower"
       ],
       [
-        "lastbrick_ss2.jpg",
-        "Removing bricks"
+        "releases/lastbrick-2.webp",
+        "Choose a brick to remove"
       ],
       [
-        "lastbrick_ss3.jpg",
-        "A tower puzzle"
+        "releases/lastbrick-3.webp",
+        "Balance the kitten as the tower tilts"
       ],
       [
-        "3rd.png",
-        "Explosive bricks"
+        "releases/lastbrick-4.webp",
+        "Chain combos and earn coins"
+      ],
+      [
+        "releases/lastbrick-5.webp",
+        "Explore 325 levels"
       ]
     ]
   },
@@ -95,20 +99,28 @@ const catalog = {
     "slug": "arrow-escape",
     "shots": [
       [
-        "screenshot3.jpg",
-        "Arrow puzzle"
+        "releases/arrowescape-1.webp",
+        "Tap an arrow with a clear path"
       ],
       [
-        "screenshot5.jpg",
-        "Maze levels"
+        "releases/arrowescape-2.webp",
+        "Beat the countdown"
       ],
       [
-        "screenshot2.jpg",
-        "Challenges"
+        "releases/arrowescape-3.webp",
+        "A blocked arrow costs a heart"
       ],
       [
-        "screenshot4.jpg",
-        "Leaderboards"
+        "releases/arrowescape-4.webp",
+        "Reveal a move with a hint"
+      ],
+      [
+        "releases/arrowescape-5.webp",
+        "Explore 700 arrow mazes"
+      ],
+      [
+        "releases/arrowescape-6.webp",
+        "Clear the last arrow"
       ]
     ]
   },
@@ -118,20 +130,90 @@ const catalog = {
     "slug": "mindolock",
     "shots": [
       [
-        "mindolock_ss1.jpg",
-        "Memory training"
+        "releases/mindolock-1.webp",
+        "Replay a pattern of tiles"
       ],
       [
-        "mindolock_ss4.jpg",
-        "Focus exercise"
+        "releases/mindolock-2.webp",
+        "Four exercises in one workout"
       ],
       [
-        "mindolock_ss2.jpg",
-        "Sequence exercise"
+        "releases/mindolock-3.webp",
+        "Recall two names"
       ],
       [
-        "mindolock_ss3.jpg",
-        "Training results"
+        "releases/mindolock-4.webp",
+        "Count the stars"
+      ],
+      [
+        "releases/mindolock-5.webp",
+        "Match a target speed"
+      ],
+      [
+        "releases/mindolock-6.webp",
+        "Review response time"
+      ],
+      [
+        "releases/mindolock-7.webp",
+        "Follow a breathing timer"
+      ]
+    ]
+  },
+  "qiyamo": {
+    "id": "qiyamo",
+    "name": "Qiyamo",
+    "slug": "qiyamo",
+    "shots": [
+      [
+        "releases/qiyamo-1.webp",
+        "Apple Watch rakah counter with iPhone companion"
+      ],
+      [
+        "releases/qiyamo-2.webp",
+        "Prayer options for the watch"
+      ],
+      [
+        "releases/qiyamo-3.webp",
+        "Daily prayer log and calendar"
+      ],
+      [
+        "releases/qiyamo-4.webp",
+        "Explore the Quran"
+      ],
+      [
+        "releases/qiyamo-5.webp",
+        "Daily gratitude journal"
+      ]
+    ]
+  },
+  "rowtrail": {
+    "id": "rowtrail",
+    "name": "RowTrail",
+    "slug": "rowtrail",
+    "shots": [
+      [
+        "releases/rowtrail-1.webp",
+        "Row marker on a crochet pattern"
+      ],
+      [
+        "releases/rowtrail-2.webp",
+        "Row counter on iPhone and Apple Watch"
+      ],
+      [
+        "releases/rowtrail-3.webp",
+        "Add a PDF, photos or text"
+      ],
+      [
+        "releases/rowtrail-4.webp",
+        "Project library"
+      ],
+      [
+        "releases/rowtrail-5.webp",
+        "Weekly reminders"
+      ],
+      [
+        "releases/rowtrail-6.webp",
+        "Offline storage on your device"
       ]
     ]
   }

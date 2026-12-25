@@ -35,14 +35,6 @@ if ($('.hero')) {
   $('.controls .next').onclick = () => feature(featured + 1);
   swipe($('.hero'), d => feature(featured + d));
 
-  function filter(kind) {
-    for (const b of all('[data-filter]')) b.setAttribute('aria-pressed', String(b.dataset.filter === kind));
-    for (const tile of all('.tile')) tile.hidden = kind !== 'all' && tile.dataset.kind !== kind;
-    $('.grid').classList.toggle('games', kind === 'game');
-    $('.grid').classList.toggle('apps', kind === 'app');
-  }
-  for (const b of all('[data-filter]')) b.onclick = () => filter(b.dataset.filter);
-
   document.querySelector('.hero').addEventListener('keydown', e => {
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') feature(featured + (e.key === 'ArrowRight' ? 1 : -1));
   });
@@ -50,7 +42,7 @@ if ($('.hero')) {
     const hash = location.hash;
     const slug = hash === '#download-arrow-escape' ? 'arrow-escape' : Object.values(catalog).find(g => '#p-' + g.id === hash)?.slug;
     if (slug) location.replace(slug + '/');
-    else if (['#screens','#highlights'].includes(hash)) $('#lineup').scrollIntoView();
+    else if (['#screens','#highlights','#lineup'].includes(hash)) $('#games').scrollIntoView();
   }
   window.addEventListener('hashchange', legacyLink);
   legacyLink();
@@ -143,4 +135,36 @@ if (strip) {
       message.textContent = url;
     }
   };
+}
+
+// Keep navigation available even when motion is disabled or the browser lacks IntersectionObserver.
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const mast = $('header');
+const scene = $('.hero, .billboard');
+let frame;
+function paintScroll() {
+  frame = 0;
+  mast.classList.toggle('scrolled', scrollY > 18);
+  if (scene && scrollY <= scene.offsetHeight + 200) {
+    scene.style.setProperty('--drift', (reduced.matches ? 0 : Math.max(0,scrollY)*0.14) + 'px');
+  }
+}
+function scheduleScroll() {
+  if (!frame) frame = requestAnimationFrame(paintScroll);
+}
+window.addEventListener('scroll',scheduleScroll,{passive:true});
+reduced.addEventListener('change',scheduleScroll);
+paintScroll();
+if (!reduced.matches && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries=>{
+    for (const entry of entries) if (entry.isIntersecting) {
+      entry.target.classList.add('in-view');
+      observer.unobserve(entry.target);
+    }
+  },{rootMargin:'0px 0px -4% 0px'});
+  for (const block of all('.section-bar, .tile, .studio .wrap, .contact, .guide li, .media .strip, .more h2')) {
+    if (block.getBoundingClientRect().top < innerHeight * 0.92) continue;
+    block.classList.add('reveal');
+    observer.observe(block);
+  }
 }

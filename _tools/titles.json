@@ -108,35 +108,39 @@
     ]
   },
   "lastbrick": {
-    "name": "Last Brick 3D",
+    "name": "Last Brick",
     "genre": "Physics puzzle",
     "policy": "games",
     "apple": "last-brick-cat-rescue-puzzle/id6814111682",
     "android": "lastbrick",
     "shots": [
       [
-        "lastbrick_ss1.jpg",
-        "A brick tower"
+        "releases/lastbrick-1.webp",
+        "Rescue the kitten on the brick tower"
       ],
       [
-        "lastbrick_ss2.jpg",
-        "Removing bricks"
+        "releases/lastbrick-2.webp",
+        "Choose a brick to remove"
       ],
       [
-        "lastbrick_ss3.jpg",
-        "A tower puzzle"
+        "releases/lastbrick-3.webp",
+        "Balance the kitten as the tower tilts"
       ],
       [
-        "3rd.png",
-        "Explosive bricks"
+        "releases/lastbrick-4.webp",
+        "Chain combos and earn coins"
+      ],
+      [
+        "releases/lastbrick-5.webp",
+        "Explore 325 levels"
       ]
     ],
     "slug": "last-brick",
-    "mode": "Cat rescue",
+    "mode": "Cat rescue puzzle",
     "banner": "lastbrick-banner",
     "cover": "lastbrick-card",
     "alt": "A startled gray cat tumbling past a brick tower",
-    "pitch": "A cat is balancing on a tower of loose bricks. Which block can you pull away safely?",
+    "pitch": "Pull the bricks out one at a time. Can you bring the kitten down without toppling the tower?",
     "steps": [
       [
         "Study the stack",
@@ -159,20 +163,28 @@
     "android": "arrowescape",
     "shots": [
       [
-        "screenshot3.jpg",
-        "Arrow puzzle"
+        "releases/arrowescape-1.webp",
+        "Tap an arrow with a clear path"
       ],
       [
-        "screenshot5.jpg",
-        "Maze levels"
+        "releases/arrowescape-2.webp",
+        "Beat the countdown"
       ],
       [
-        "screenshot2.jpg",
-        "Challenges"
+        "releases/arrowescape-3.webp",
+        "A blocked arrow costs a heart"
       ],
       [
-        "screenshot4.jpg",
-        "Leaderboards"
+        "releases/arrowescape-4.webp",
+        "Reveal a move with a hint"
+      ],
+      [
+        "releases/arrowescape-5.webp",
+        "Explore 700 arrow mazes"
+      ],
+      [
+        "releases/arrowescape-6.webp",
+        "Clear the last arrow"
       ]
     ],
     "slug": "arrow-escape",
@@ -188,7 +200,7 @@
       ],
       [
         "Clear the maze",
-        "Start with the free arrows. Each one you remove opens up new routes."
+        "Tap an arrow with a clear path. A blocked move costs a heart."
       ],
       [
         "Beat the clock",
@@ -204,20 +216,32 @@
     "android": "mindolock",
     "shots": [
       [
-        "mindolock_ss1.jpg",
-        "Memory training"
+        "releases/mindolock-1.webp",
+        "Replay a pattern of tiles"
       ],
       [
-        "mindolock_ss4.jpg",
-        "Focus exercise"
+        "releases/mindolock-2.webp",
+        "Four exercises in one workout"
       ],
       [
-        "mindolock_ss2.jpg",
-        "Sequence exercise"
+        "releases/mindolock-3.webp",
+        "Recall two names"
       ],
       [
-        "mindolock_ss3.jpg",
-        "Training results"
+        "releases/mindolock-4.webp",
+        "Count the stars"
+      ],
+      [
+        "releases/mindolock-5.webp",
+        "Match a target speed"
+      ],
+      [
+        "releases/mindolock-6.webp",
+        "Review response time"
+      ],
+      [
+        "releases/mindolock-7.webp",
+        "Follow a breathing timer"
       ]
     ],
     "slug": "mindolock",
@@ -225,7 +249,7 @@
     "banner": "mindolock-banner",
     "cover": "mindolock-card",
     "alt": "A luminous brain against waves of teal light",
-    "pitch": "Practice recall, focus and visual observation with short exercises that fit into your day.",
+    "pitch": "Test your memory, attention and timing in short workouts, then take a guided breathing break.",
     "steps": [
       [
         "Remember a sequence",
@@ -236,9 +260,107 @@
         "Follow the rhythm of a short attention exercise and time each tap."
       ],
       [
-        "Review your results",
-        "Check your streaks and compare your recent sessions. Choose what to practice next."
+        "See your results",
+        "Review your response time after a round or settle into a guided breathing exercise."
       ]
-    ]
+    ],
+    "kind": "app"
+  },
+  "qiyamo": {
+    "name": "Qiyamo",
+    "genre": "Prayer tracker",
+    "mode": "iPhone & Apple Watch",
+    "policy": "qiyamo",
+    "slug": "qiyamo",
+    "apple": "qiyamo-prayer-tracker/id6844651520",
+    "pitch": "Count rakahs on your Apple Watch and keep track of daily prayers on your iPhone.",
+    "steps": [
+      [
+        "Start a prayer",
+        "Choose your prayer on the watch. Qiyamo follows each rakah and shows your sujood count."
+      ],
+      [
+        "See your day",
+        "Check local prayer times, mark the five daily prayers and keep a list of prayers to make up."
+      ],
+      [
+        "Make time for gratitude",
+        "Read a verse and write down something you’re grateful for."
+      ]
+    ],
+    "shots": [
+      [
+        "releases/qiyamo-1.webp",
+        "Apple Watch rakah counter with iPhone companion"
+      ],
+      [
+        "releases/qiyamo-2.webp",
+        "Prayer options for the watch"
+      ],
+      [
+        "releases/qiyamo-3.webp",
+        "Daily prayer log and calendar"
+      ],
+      [
+        "releases/qiyamo-4.webp",
+        "Explore the Quran"
+      ],
+      [
+        "releases/qiyamo-5.webp",
+        "Daily gratitude journal"
+      ]
+    ],
+    "kind": "app",
+    "country": "in"
+  },
+  "rowtrail": {
+    "name": "RowTrail",
+    "genre": "Crochet & knitting",
+    "mode": "iPhone & Apple Watch",
+    "policy": "rowtrail",
+    "slug": "rowtrail",
+    "apple": "rowtrail-crochet-row-counter/id6846162069",
+    "pitch": "Count rows on your iPhone or Apple Watch and find your place in a pattern when you pick it up again.",
+    "steps": [
+      [
+        "Bring a pattern",
+        "Open a PDF, photograph a paper pattern or paste written instructions."
+      ],
+      [
+        "Count each row",
+        "Tap your phone or watch when you finish a row. Undo a tap if you get ahead of yourself."
+      ],
+      [
+        "Mark your place",
+        "Move the marker to the line you’re working on. With Pro, it moves automatically as you count."
+      ]
+    ],
+    "shots": [
+      [
+        "releases/rowtrail-1.webp",
+        "Row marker on a crochet pattern"
+      ],
+      [
+        "releases/rowtrail-2.webp",
+        "Row counter on iPhone and Apple Watch"
+      ],
+      [
+        "releases/rowtrail-3.webp",
+        "Add a PDF, photos or text"
+      ],
+      [
+        "releases/rowtrail-4.webp",
+        "Project library"
+      ],
+      [
+        "releases/rowtrail-5.webp",
+        "Weekly reminders"
+      ],
+      [
+        "releases/rowtrail-6.webp",
+        "Offline storage on your device"
+      ]
+    ],
+    "kind": "app"
   }
 }
